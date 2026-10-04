@@ -3,7 +3,7 @@ title: 'Terms and Conditions'
 description: 'The terms that govern use of Friction.'
 ---
 
-**Effective date:** 19 July 2026
+**Effective date:** 5 October 2026
 
 These Terms and Conditions ("Terms") govern your use of the Friction Android application ("Friction", "the app", "we", "us", or "our"), provided by Chirag Dua. By downloading, installing, or using Friction, you agree to these Terms. If you do not agree, do not use the app.
 
@@ -13,13 +13,15 @@ Your use of Friction is also subject to the [Friction Privacy Policy](https://ch
 
 Friction is a digital wellbeing and productivity tool. It can add a deliberate pause before selected apps open and, when enabled, after you unlock your device.
 
+Focus lets you choose a timed session and whitelist apps. History displays locally recorded gate and session activity. Capture a thought lets you save short notes during Focus and delete them later in History. Gate customization changes appearance and wording, not the purpose of the controls.
+
 Friction is not a medical, mental-health, emergency, parental-control, anti-theft, security, or communications service. It does not guarantee changes to your behaviour, wellbeing, attention, productivity, or screen time.
 
 ## 2. Device and Feature Limitations
 
 Friction relies on Android system services and the permissions you choose to grant. Its behaviour can vary by Android version, phone manufacturer, battery-management settings, accessibility settings, installed apps, and other device restrictions.
 
-We do not guarantee that the gate, reminders, background functionality, or Close phone feature will work at every moment or on every device. Phone makers may delay, restrict, or stop background activity. You remain responsible for checking that Friction is working as expected on your device.
+We do not guarantee that gates, Focus sessions, reminders, background functionality, or local history recording will work at every moment or on every device. Phone makers may delay, restrict, or stop background activity. You remain responsible for checking that Friction is working as expected on your device.
 
 Do not rely on Friction to manage emergency situations, calls, alarms, medical needs, safety-critical communications, or access to your device.
 
@@ -33,14 +35,20 @@ You decide which apps and presets to configure, whether to enable lockscreen fri
 - disabling Friction, resetting setup, or uninstalling the app when you no longer want to use it; and
 - complying with laws and rules that apply to your use of the app.
 
+Hard mode is optional and requires confirmation. While enabled, preset changes and requests to turn Hard mode off take effect at the next local midnight, not immediately. It does not prevent you from accessing Android settings, revoking permissions, or uninstalling Friction.
+
+Lockscreen and Focus passes have separate daily allowances: one new pass per local day, with unused passes carried forward up to a balance of two. A Focus pass ends the session early. These are local app features, not purchased currency. Device clock changes and device restrictions may affect date-based features.
+
+Reset setup does not revoke Android permissions. History and saved thoughts are retained unless you choose Clear history. Individual thought deletion and Clear history cannot be undone. Friction has no cloud backup or sync; do not use it as the only place to keep important information.
+
 ## 4. Permissions
 
 Some features require Android permissions or special access. These may include:
 
-- **Accessibility access**, which lets Friction notice when a selected app becomes active so it can show a friction gate;
+- **Accessibility access**, which supports app/unlock gates and returning to Focus when a non-whitelisted app is opened, while allowing trusted Android settings and call screens;
 - **Display over other apps**, which lets Friction show a friction gate over other apps
 - **Battery optimisation settings**, which can help the app work more reliably in the background; and
-- **Notification permission**, which allows Friction to send optional reminders where supported.
+- **Notification permission**, which is requested during setup and supports active Focus notifications and local reminders.
 
 You can review or revoke these permissions in Android Settings. Removing a permission may prevent related Friction features from working.
 
