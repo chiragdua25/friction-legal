@@ -1,102 +1,190 @@
 ---
-title: 'Privacy Policy'
-description: 'How Friction handles information and permissions.'
+title: "Privacy Policy"
+description: "How Friction handles local information, purchases and permissions."
 ---
 
-**Effective date:** 5 October 2026
+**Effective date:** 30 October 2026
 
-Friction is provided by Chirag Dua ("we", "us", or "our"). This Privacy Policy explains how the Friction Android app handles information when you use it.
+Friction is provided by Chirag Dua, operating under the Google Play developer name “Minor Character” (“we”, “us”, “our”). This policy explains how
+the Friction Android app and its purchase-verification services handle information.
 
 ## Summary
 
-Friction is designed to work on your device. It does not require an account and does not use advertising, analytics, cloud storage, or a remote database. The app does not transmit your Friction settings, selected-app information, or Accessibility Service information to us.
+Your presets, selected-app information, Focus activity, history and saved thoughts
+are processed and stored on your device, not uploaded to our purchase-verification
+backend. Friction does not require a separate Friction account.
 
-## Information Friction Handles
+Friction also uses Google Play billing and an online backend to check purchases,
+restore Pro access, acknowledge transactions and respond to purchase-status changes.
+These functions send limited purchase and installation-verification information
+off your device. It would therefore be inaccurate to describe the whole app as
+having no Internet access, server or remote records.
 
-Friction handles the following information locally on your device to provide its features:
+We do not sell your personal data. We do not use your local activity history or
+saved thoughts for advertising or behavioural profiling.
 
-- **Selected-app information:** the package names and labels of installed apps shown in the app picker, plus the apps you choose to include in a Friction preset.
-- **Friction settings:** preset names, schedules, durations, gate designs, theme and haptic preferences, onboarding status, daily pass balances, and pending Hard mode changes.
-- **Focus sessions:** the session duration, start and end times, completion status, and the apps you whitelist for that session.
-- **History:** local records of gates shown, time spent pausing, gate outcomes, passes used, and Focus sessions. These records provide the Day, Week, and Month views; they are not uploaded to us or an analytics provider.
-- **Saved thoughts:** text you explicitly save using Capture a thought during Focus, together with its save time and session identifier. Each thought is limited to 140 characters and is stored locally in History.
-- **Foreground-app events:** when the Accessibility Service is enabled, Friction receives the package name of the app whose window becomes active so it can decide whether to show a gate. Friction is configured not to retrieve window content, text typed into apps, screenshots, passwords, messages, contacts, or web browsing content.
-- **Screen state:** when lockscreen friction is enabled, Friction uses device screen-off and user-unlock events to decide when to show a lockscreen gate.
-- **Battery-reliability status:** Friction checks whether Android is allowing it to run without battery optimisation so its gate can work reliably.
-- **Notification status:** Friction checks notification access during setup. Notifications show an active Focus session's timer and end time, and occasional on-device reminders. Scheduling and message selection happen locally.
+## Information handled on your device
 
-## How Information Is Used
+Friction handles the following locally to provide its features:
 
-Friction uses this information only to:
+- Installed-app package names and labels shown in its app picker, and the apps you
+  select for presets or allow during Focus.
+- Preset names, schedules, durations, gate designs, theme/haptic preferences,
+  onboarding state, pass balances and pending Hard mode changes.
+- Focus session start/end times, duration, status and allowed apps.
+- History of gates, pause time, outcomes, passes used and Focus sessions.
+- Thoughts you deliberately save during Focus, with their save time and session
+  reference. A saved thought is limited to 140 characters.
+- Foreground-window app/package information and screen lock/unlock events needed
+  to decide when to show a gate.
+- Permission, notification and battery-reliability status used for setup and
+  on-device operation.
 
-- show the installed apps that can be selected for a preset;
-- apply the friction gate to your chosen apps and, if enabled, after device unlock;
-- remember your settings and complete an active friction timer;
-- run Focus sessions while keeping trusted Android settings and call screens accessible;
-- show your local history and let you save or delete thoughts;
-- apply scheduled Hard mode changes and daily pass allowances;
-- avoid interrupting active or ringing phone calls; and
-- send occasional Friction reminders when notifications are allowed.
+Friction's purchase-verification requests do not send these presets, installed-app selections,
+Accessibility events, history or thoughts to our purchase-verification server.
+History and thoughts are stored in a local Room database. Friction disables
+Android cloud backup and device-transfer backup for its own app storage; there
+is no Friction cloud-sync service for this local content.
 
-## Storage and Sharing
+## Purchases, Pro access and installation verification
 
-Friction stores its settings in private Android app storage on your device. We do not operate a server for the app and do not collect, sell, rent, share, or transmit this information to third parties.
+Google Play handles checkout and payment processing. Our custom verification
+request does not ask for or receive your card number, bank details or Google
+account password. Google handles information you provide directly to its payment
+services under its own policies.
 
-History and saved thoughts are stored in a local Room database. Friction disables Android cloud backup and device-transfer backup for its app data. There is no cloud sync or recovery service: clearing app storage or uninstalling Friction removes this data. Saved thoughts are not end-to-end encrypted notes; they rely on Android's app storage protections and your device security.
+For purchase verification, Friction sends our backend the Google Play purchase
+token, product identifier, a fresh request value, the installation's public
+cryptographic key and a proof made with that installation's key. A key or key
+fingerprint identifies an app installation for receipt verification; it is not
+an advertising identifier. The private key remains in Android Keystore and is
+not sent to our server.
 
-## Permissions and Device Features
+Our backend checks purchase state with Google, acknowledges eligible purchases
+and returns a signed Pro-access receipt. The app stores receipt/access information
+locally. Server-side verification records include a purchase-token hash, product,
+environment, entitlement state, verification revision and check timestamps.
+A token hash is still purchase-related information, not a promise of anonymous data.
 
-Friction asks for or uses the following Android permissions and system features:
+Google Play ownership checks may run when you open the app or Pro screen, not
+only after you tap Buy. Server verification can occur when ownership changes,
+on a periodic refresh or when you use Restore. Google purchase-status notifications
+also reach our backend. These checks help reflect pending purchases, cancellations,
+refunds that remove access, chargebacks and other ownership changes. Friction
+does not require you to create a separate account to restore a Play purchase.
 
-- **Accessibility Service / Monitor:** required to detect foreground apps and unlock events, show your gates, and return to Focus when an app outside your whitelist is opened. You enable this in Android Accessibility settings after seeing Friction's in-app explanation. Trusted system settings and call screens remain accessible.
-- **Display over other apps:** required for friction gate to appear over apps selected by user.
-- **Battery optimisation settings:** used to help Friction remain reliable in the background. The app opens Android settings so you can choose the appropriate option for your device.
-- **Notifications:** requested as part of completing setup. Used for the active Focus timer/end time and occasional reminders. You retain control of this permission and can revoke it in Android settings.
-- **Vibration:** used for haptic feedback when enabled in Friction's settings.
-- **Boot events:** used to recover session state and reschedule local reminders or pending changes after a device restart.
-- **Installed-app visibility:** used to show launchable apps in the app picker and to apply the presets you choose.
+If an acknowledgement cannot finish immediately, the backend can temporarily
+retain an encrypted purchase token to retry it. Our servers must be able to
+process that token; HTTPS and server-side encryption are not end-to-end encryption
+that hides purchase information from us.
 
-Turning off a permission or disabling the Accessibility Service can limit or stop the related Friction feature.
+## Hosting, technical information and other services
 
-Friction does not request Device Admin, microphone, contacts, location, or Internet access. Call-related checks use Android audio state and trusted call-app identities, not the content of calls.
+We use Cloudflare Workers and D1 for purchase verification and related records.
+Google Play provides billing and purchase checks, and Google Cloud Pub/Sub carries
+purchase-status notifications. These services receive the information necessary
+to perform their roles.
 
-## Your Choices and Deletion
+Network and hosting services also receive normal connection/request information,
+which can include IP address, request time, route, status and diagnostic/security
+metadata. Google Play and its billing components may process operational information
+when they are initialized or used, including for service operation and fraud
+prevention. This activity is distinct from uploading your Friction thoughts,
+settings or Accessibility history.
 
-You can control Friction's local data at any time:
+Our custom error handling avoids logging purchase tokens and request bodies.
+Automatic Worker traces are disabled because provider URLs can contain purchase
+tokens. This does not mean that our hosting/payment providers receive no network
+metadata or maintain no operational records.
 
-- edit or delete presets in the app (with Hard mode enabled, preset changes wait until the next local midnight);
-- delete individual saved thoughts in History without deleting session statistics;
-- use Reset setup to clear preset setup; history is retained unless you explicitly tick Clear history, which immediately deletes recorded history and saved thoughts, even when Hard mode is enabled;
-- disable Accessibility, display-over-other-apps access, battery exemptions, or notifications in Android settings; and
-- clear Friction's app storage or uninstall the app to remove locally stored Friction data from your device.
+We use this information for purchase functionality, restoring access, transaction
+recovery, security, abuse prevention and diagnosing service failures.
 
-Friction does not provide accounts, so there is no account or server-side profile to delete.
+## Retention
 
-## External Links
+Different kinds of information have different lifecycles:
 
-Legal pages and device troubleshooting links open in your browser. The website or hosting provider may receive normal web-request information, such as your IP address and browser details. These visits are separate from Friction's local app data; the app does not attach your presets, history, or thoughts to those links.
+- Local settings, history, thoughts and cached purchase-access data remain until
+  the relevant app control removes them, app storage is cleared or the app is
+  uninstalled. Cached purchase-access data can also be updated or cleared by
+  ownership/verification results. Deleting a thought or clearing History does
+  not delete other data.
+- Server entitlement-verification records currently have no automatic expiry.
+  They can remain to support ownership verification, restores, purchase disputes
+  and abuse prevention. Clearing your phone does not remove those records.
+- Encrypted acknowledgement-recovery jobs have a retry window of approximately
+  72 hours, bounded by purchase timing. Completed/revoked jobs are removed.
+  Failed jobs have token ciphertext removed when processed; failed-job metadata
+  becomes eligible for cleanup after 30 days.
+- Completed notification-ledger records normally become eligible for cleanup
+  after 35 days. Unresolved notification records may remain for investigation.
+- Our purchase-notification messaging subscriptions are configured with seven-day
+  message retention and do not retain acknowledged messages under that setting.
+- Operational logs, provider backups and provider security records have separate
+  configured/provider retention, not necessarily the same lifetime as D1 rows.
 
-## Contact and Voluntary Emails
+Scheduled cleanup can be delayed by failures or backlog. The retry and cleanup
+windows above are not guarantees that every copy is erased at an exact hour.
+Provider retention and any lawful retention requirements also apply.
 
-If you choose to email us with a bug report, feature request, or privacy question, we receive the information you include in that email, such as your email address, device model, Android version, and description of the issue. We use that information only to respond to your request or improve Friction. We do not add it to a marketing list or sell it.
+## Permissions and device features
 
-We retain support correspondence only for as long as reasonably necessary to respond, maintain support records, or meet legal obligations. To request deletion of a support email, contact us at **cdua.friction@gmail.com**.
+Accessibility access lets Friction detect the app/window in use, show configured
+gates and return to Focus when a non-allowed app opens. Friction is configured not
+to retrieve window contents, messages, passwords, screenshots or text typed into
+other apps. Trusted Android settings and call screens remain accessible.
+You can disable the service in Android settings.
 
-## Children
+Display-over-other-apps access supports gates. Battery-reliability settings help
+background operation. Notifications support Focus timing and local reminders;
+vibration supports haptics; boot events support recovery and rescheduling.
+Internet/network access supports purchase services.
 
-Friction is not directed to children under the age of 13. We do not knowingly collect personal information from children.
+Friction does not request Device Admin, microphone, contacts or device-location
+permissions. That statement concerns Android permission requests; it is not a
+claim that a network provider never receives an IP address. Call-related checks
+use Android audio state and trusted call-app identities, not call contents.
 
-## Security
+## Your choices, local deletion and privacy requests
 
-Friction keeps its app settings in Android's private app storage. Because Friction does not send app data to a server, there is no Friction cloud account or remote profile associated with your settings. No method of storage is completely risk-free; please keep your device protected with the security controls available on your device.
+You can edit presets, revoke Android permissions, delete individual thoughts and
+clear local History. Hard mode can delay preset changes or preset reset; choosing
+Clear history deletes history/thoughts immediately. Reset setup alone does not
+erase all app data, purchase records or pass balances.
 
-## Changes to This Policy
+Clearing app storage or uninstalling removes local Friction data and cached access.
+It does not cancel/refund a Google Play purchase or automatically delete our
+server-side verification records. Restoring an eligible purchase may require
+Google Play ownership checks, an Internet connection and server verification.
 
-We may update this Privacy Policy when Friction's data practices change. We will update the effective date at the top of this page and make the revised policy available at the same public URL.
+Friction has no separate Friction account to delete. For questions or privacy
+requests about remote purchase-verification records, contact cdua.friction@gmail.com.
+We may need information sufficient to identify the relevant records and verify
+your request. Do not send passwords, private keys or full payment-card details.
+We will explain what can be located and handled under applicable requirements;
+this is not an in-app one-click or automatic server-deletion service.
 
-## Contact
+## Support emails and external websites
 
-For privacy questions or requests, contact:
+If you email us, we receive the address and information you include. We use it to
+respond and maintain appropriate support records, not automatically add you to a
+marketing list. Please avoid unnecessary sensitive information.
 
-**Chirag Dua**  
-**Email:** cdua.friction@gmail.com
+Legal and troubleshooting pages open in your browser. Their hosting providers
+may receive normal web-request information. Friction does not attach your
+presets, history or thoughts to those links.
+
+## Children, security and changes
+
+Friction is not directed to children under 13. If you believe a child has provided
+information to us, contact us.
+
+Local app storage protections, HTTPS, installation keys, signed receipts and
+limited encrypted recovery storage help protect data, but no system is risk-free.
+Local thoughts are not an end-to-end encrypted notes service.
+
+We will update this policy and its effective date when our practices change,
+with additional notice where required. Your applicable privacy rights are not
+limited by this policy.
+
+For privacy questions, contact Minor Character / Chirag Dua at cdua.friction@gmail.com.

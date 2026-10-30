@@ -1,104 +1,176 @@
 ---
-title: 'Terms and Conditions'
-description: 'The terms that govern use of Friction.'
+title: "Terms and Conditions"
+description: "The terms that govern use of Friction and Friction Pro."
 ---
 
-**Effective date:** 5 October 2026
+**Effective date:** 30 October 2026
 
-These Terms and Conditions ("Terms") govern your use of the Friction Android application ("Friction", "the app", "we", "us", or "our"), provided by Chirag Dua. By downloading, installing, or using Friction, you agree to these Terms. If you do not agree, do not use the app.
+These Terms govern use of the Friction Android app, provided by Chirag Dua, operating under the Google Play developer name “Minor Character”.
+Your use is also subject to the [Privacy Policy](https://chiragdua25.github.io/friction-legal/privacy-policy/).
+Nothing here excludes consumer rights that cannot lawfully be excluded.
 
-Your use of Friction is also subject to the [Friction Privacy Policy](https://chiragdua25.github.io/friction-legal/privacy-policy/).
+## 1. What Friction does
 
-## 1. What Friction Does
+Friction is a digital-wellbeing and productivity tool. It can add a deliberate
+pause before selected apps open and, when enabled, after device unlock. Focus
+lets you choose a timed session and allowed apps. History records activity
+locally; Capture a thought saves short notes locally during Focus.
 
-Friction is a digital wellbeing and productivity tool. It can add a deliberate pause before selected apps open and, when enabled, after you unlock your device.
+Friction is not a medical, mental-health, emergency, parental-control, anti-theft,
+security or communications service. It does not guarantee changes in behaviour,
+wellbeing, productivity, attention or screen time. Do not rely on it for emergency
+access, calls, alarms, medical needs or safety-critical communications.
 
-Focus lets you choose a timed session and whitelist apps. History displays locally recorded gate and session activity. Capture a thought lets you save short notes during Focus and delete them later in History. Gate customization changes appearance and wording, not the purpose of the controls.
+## 2. Free features and Friction Pro
 
-Friction is not a medical, mental-health, emergency, parental-control, anti-theft, security, or communications service. It does not guarantee changes to your behaviour, wellbeing, attention, productivity, or screen time.
+Friction has Free features and an optional Friction Pro lifetime purchase.
+Current limits are up to one-minute pauses, three-hour Focus sessions and four
+allowed apps for Free; verified Pro supports pauses up to five minutes, Focus
+up to 12 hours and up to eight allowed apps. The app shows available choices.
 
-## 2. Device and Feature Limitations
+Friction Pro is a one-time, non-consumable Google Play purchase, not a recurring
+subscription. “Lifetime” means the Pro entitlement has no scheduled subscription
+expiry or recurring renewal payment. It does not promise that every future product
+or new feature will be included, or remove the compatibility and service-availability
+limitations below. Any product description or consumer rights applicable to your
+purchase continue to apply.
 
-Friction relies on Android system services and the permissions you choose to grant. Its behaviour can vary by Android version, phone manufacturer, battery-management settings, accessibility settings, installed apps, and other device restrictions.
+The applicable price, currency, taxes and payment details are those shown by
+Google Play before you confirm checkout. Do not confirm if they are not acceptable.
+You authorize a purchase through Google's checkout, not by merely opening the Pro
+screen or tapping Restore.
 
-We do not guarantee that gates, Focus sessions, reminders, background functionality, or local history recording will work at every moment or on every device. Phone makers may delay, restrict, or stop background activity. You remain responsible for checking that Friction is working as expected on your device.
+## 3. Verification, activation and Restore
 
-Do not rely on Friction to manage emergency situations, calls, alarms, medical needs, safety-critical communications, or access to your device.
+Pro access is granted after the app verifies eligible completed ownership. Pending
+payment is not active Pro access. Google Play and our purchase-verification service
+must be available for a new verification or restore.
 
-## 3. Your Choices and Responsibilities
+A successful payment can be followed by a temporary activation delay if network
+or verification services fail. Use Restore or contact support rather than buying
+the same item again. Restore checks eligible ownership; it does not intentionally
+place another order. It normally requires the Google Play account used for the
+purchase and a compatible supported installation.
 
-You decide which apps and presets to configure, whether to enable lockscreen friction, and which permissions to grant. You are responsible for:
+The app may check Play ownership when opened and refresh server verification
+periodically or when Restore is used. Previously verified active access can be
+remembered during a temporary connection failure. A roughly weekly server-refresh
+target is not a seven-day subscription or automatic expiry.
 
-- reviewing the app's settings and permissions;
-- using Friction only on devices you are authorised to use;
-- keeping access to your device and device unlock method available to you;
-- disabling Friction, resetting setup, or uninstalling the app when you no longer want to use it; and
-- complying with laws and rules that apply to your use of the app.
+Access can change if Google reports the purchase as absent, cancelled, revoked,
+charged back or otherwise no longer eligible. A refund that also removes the
+entitlement can remove Pro. Refunding and revoking access are not always the
+same action. Uninstalling the app does not itself cancel a purchase or request
+a refund.
 
-Hard mode is optional and requires confirmation. While enabled, preset changes and requests to turn Hard mode off take effect at the next local midnight, not immediately. It does not prevent you from accessing Android settings, revoking permissions, or uninstalling Friction.
+These controls do not turn Free features into a paid subscription. An old sandbox
+test purchase is not a real production Pro purchase.
 
-Lockscreen and Focus passes have separate daily allowances: one new pass per local day, with unused passes carried forward up to a balance of two. A Focus pass ends the session early. These are local app features, not purchased currency. Device clock changes and device restrictions may affect date-based features.
+## 4. Refunds and purchase support
 
-Reset setup does not revoke Android permissions. History and saved thoughts are retained unless you choose Clear history. Individual thought deletion and Clear history cannot be undone. Friction has no cloud backup or sync; do not use it as the only place to keep important information.
+Google Play purchases are subject to applicable Google Play rules and mandatory
+consumer rights. A blanket “all sales final/no refunds” statement does not
+override those rights or Google's decisions.
 
-## 4. Permissions
+Use [Google Play's refund process](https://support.google.com/googleplay/answer/2479637?hl=en)
+or contact cdua.friction@gmail.com for purchase problems. Eligibility depends on
+the purchase and applicable circumstances; these Terms do not promise automatic
+approval of every request or impose a new universal refund deadline.
+Never send your Google password, private keys or card number to support.
 
-Some features require Android permissions or special access. These may include:
+## 5. Passes and protected timing
 
-- **Accessibility access**, which supports app/unlock gates and returning to Focus when a non-whitelisted app is opened, while allowing trusted Android settings and call screens;
-- **Display over other apps**, which lets Friction show a friction gate over other apps
-- **Battery optimisation settings**, which can help the app work more reliably in the background; and
-- **Notification permission**, which is requested during setup and supports active Focus notifications and local reminders.
+Focus Golden Passes are free, local, consumable allowances for ending Focus early.
+A new installation starts with one Focus pass. One pass can accrue for each new
+month recognized by Friction's protected clock, with a maximum balance of two.
+Unused passes carry forward only up to that cap. Several elapsed protected months
+can replenish a balance only up to two; a grant skipped because the balance was
+already full is not banked beyond the cap.
 
-You can review or revoke these permissions in Android Settings. Removing a permission may prevent related Friction features from working.
+Lockscreen passes have their own separate balance and remain daily in this version:
+initially one, with one per protected day and a maximum balance of two. Spending
+a Focus pass does not spend a lockscreen pass.
 
-For more information about how Friction handles data associated with these features, read the [Friction Privacy Policy](https://chiragdua25.github.io/friction-legal/privacy-policy/).
+The protected clock is intended to prevent obtaining extra passes or shortening
+Hard mode waits by editing phone date/time. It is initially seeded from device time
+and then advances conservatively. Restarts/powered-off time can delay refills and
+pending changes; grants are not guaranteed at the exact first-of-month midnight
+shown by a subsequently edited phone calendar.
 
-## 5. Licence to Use Friction
+These passes are not currently sold, cash, transferable currency or redeemable
+for money. There is no paid “End Focus Early” offer in these Terms or this release.
+Pro does not create an additional pass grant under the current rule.
+An update from an older version does not promise another new-install grant.
 
-Subject to these Terms, we grant you a limited, personal, non-exclusive, non-transferable, revocable licence to install and use Friction on devices you own or are authorised to use.
+## 6. Permissions, Hard mode and your choices
 
-Except where applicable law permits it, you must not copy, modify, distribute, sell, rent, lease, reverse engineer, decompile, or attempt to extract the source code of the app.
+You decide which apps/presets to configure and which Android permissions to grant.
+Accessibility access, overlays, battery-reliability settings and notifications
+support the related features. You can review/revoke them in Android settings.
 
-## 6. Feedback and Support
+Hard mode is optional and requires confirmation. Preset edits and requests to
+turn it off can be delayed until the next protected day boundary (midnight in
+Friction's protected time). It does not prevent access to trusted Android settings,
+revoking permissions or uninstalling the app.
 
-You may report bugs or request features through the app or by contacting us. Feedback is voluntary. You grant us a non-exclusive, worldwide, royalty-free right to use, reproduce, and adapt your feedback to maintain and improve Friction, without compensation to you.
+You are responsible for using Friction only on authorized devices, keeping your
+device unlock method available, reviewing its settings and checking that it works
+as expected. Do not configure it in a way that interferes with essential access.
 
-Please avoid sending sensitive personal information in support messages unless it is necessary to explain a problem.
+## 7. Local content, reset and deletion
 
-## 7. Updates and Availability
+Presets, history and thoughts are local app content, not a cloud-backup service.
+Do not use Friction as the only copy of important notes.
 
-We may update, change, suspend, or discontinue any part of Friction at any time. Updates may be necessary to keep the app compatible with Android, improve reliability, address security issues, or change features.
+Deleting a thought or choosing Clear history cannot be undone through Friction.
+Clear history removes recorded history and thoughts, not remote billing records.
+Reset setup clears preset/selected-app setup; it does not automatically reset all
+pass balances, remove every purchase credential or delete history. With Hard mode,
+preset reset can be delayed, while expressly choosing Clear history is immediate.
 
-We do not promise that a particular feature will remain available forever or that the app will be uninterrupted, error-free, or compatible with every device.
+Clearing app storage or uninstalling removes local app data and cached access.
+It does not automatically erase remote purchase-verification records or refund
+a Play purchase. See the Privacy Policy for retention and privacy requests.
 
-## 8. Disclaimers
+## 8. Device limitations, changes and availability
 
-Friction is provided on an "as is" and "as available" basis. To the maximum extent permitted by law, we disclaim warranties of any kind, including implied warranties of merchantability, fitness for a particular purpose, and non-infringement.
+Behaviour varies with Android versions, phone manufacturers, battery management,
+accessibility settings and other device restrictions. Background activity,
+reminders, gates and session recovery may be delayed or stopped. Internet,
+Google Play or backend outages can affect purchases, verification and restore.
 
-Nothing in these Terms limits any consumer rights that cannot legally be excluded or limited.
+We may provide updates for compatibility, reliability, security and feature
+changes. We do not guarantee error-free or uninterrupted operation on every device.
+Changes or discontinuation remain subject to the purchase description, applicable
+law and any remedies owed for paid services; this paragraph is not a waiver of
+those obligations.
 
-## 9. Limitation of Liability
+## 9. Licence, acceptable use and feedback
 
-To the maximum extent permitted by law, Chirag Dua and Friction will not be liable for indirect, incidental, special, consequential, or punitive damages, or for loss of data, use, profits, goodwill, or device access arising from or related to your use of, or inability to use, Friction.
+We grant a personal, limited, non-exclusive, non-transferable licence to use the
+app on devices you own or are authorized to use, subject to these Terms and the
+terms of your Google Play purchase. Do not misuse the service, forge purchase
+proofs, redistribute purchase credentials or bypass access controls. Restrictions
+on copying, modification or reverse engineering apply only to the extent permitted
+by applicable law.
 
-Nothing in these Terms excludes or limits liability where the law does not allow it to be excluded or limited.
+Feedback is voluntary. You allow us to use suggestions to maintain and improve
+Friction without an obligation to pay for them. Please avoid including unnecessary
+sensitive information in support messages.
 
-## 10. Ending Your Use
+## 10. Liability, ending use and updates to these Terms
 
-You may stop using Friction at any time by disabling its permissions, resetting its setup, or uninstalling it.
+To the extent permitted by applicable law, the app is provided as available and
+we do not accept liability for indirect or consequential loss arising from its use.
+Nothing here excludes liability or warranties that cannot lawfully be excluded,
+or reduces non-excludable consumer rights.
 
-We may suspend or end your right to use Friction if you breach these Terms or misuse the app. Sections that by their nature should continue after use ends, including intellectual-property, disclaimer, liability, and feedback provisions, will continue to apply.
+You can stop using Friction by disabling permissions or uninstalling. Rights
+needed to address purchase disputes, misuse or legal obligations may continue
+after use ends. We may restrict misuse of the service consistently with applicable
+law; this is not authority to disregard a valid purchase or consumer remedy.
 
-## 11. Changes to These Terms
+We may update these Terms and their effective date, with additional notice where
+required. Changes do not remove rights that already apply to your purchase.
 
-We may update these Terms from time to time. The current version will show an updated effective date. Where required by law, we will provide additional notice of material changes.
-
-By continuing to use Friction after updated Terms take effect, you agree to the updated Terms to the extent permitted by law.
-
-## 12. Contact
-
-For questions about these Terms, contact:
-
-**Chirag Dua**  
-cdua.friction@gmail.com
+Contact Minor Character / Chirag Dua at cdua.friction@gmail.com for questions or support.
