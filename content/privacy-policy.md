@@ -3,48 +3,60 @@ title: "Privacy Policy"
 description: "How Friction handles local information, purchases and permissions."
 ---
 
-**Effective date:** 30 October 2026
+**Effective date:** 25 December 2026
 
 Friction is provided by Chirag Dua, operating under the Google Play developer name “Minor Character” (“we”, “us”, “our”). This policy explains how
 the Friction Android app and its purchase-verification services handle information.
 
 ## Summary
 
-Your presets, selected-app information, Focus activity, history and saved thoughts
-are processed and stored on your device, not uploaded to our purchase-verification
-backend. Friction does not require a separate Friction account.
+Friction keeps your presets, app selections and History on your device. Text
+you type in **Set Intent** is for the current gate only. Friction does not
+upload this information to our servers or require a separate Friction account.
 
 Friction also uses Google Play billing and an online backend to check purchases,
 restore Pro access, acknowledge transactions and respond to purchase-status changes.
-These functions send limited purchase and installation-verification information
-off your device. It would therefore be inaccurate to describe the whole app as
-having no Internet access, server or remote records.
+These functions send purchase and installation-verification information off
+your device, as explained below.
 
-We do not sell your personal data. We do not use your local activity history or
+We do not sell your personal data or use your local activity, intent text or
 saved thoughts for advertising or behavioural profiling.
 
 ## Information handled on your device
 
-Friction handles the following locally to provide its features:
+Friction uses the following information on your device:
 
-- Installed-app package names and labels shown in its app picker, and the apps you
-  select for presets or allow during Focus.
-- Preset names, schedules, durations, gate designs, theme/haptic preferences,
-  onboarding state, pass balances and pending Hard mode changes.
-- Focus session start/end times, duration, status and allowed apps.
-- History of gates, pause time, outcomes, passes used and Focus sessions.
-- Thoughts you deliberately save during Focus, with their save time and session
-  reference. A saved thought is limited to 140 characters.
-- Foreground-window app/package information and screen lock/unlock events needed
-  to decide when to show a gate.
-- Permission, notification and battery-reliability status used for setup and
-  on-device operation.
+- **Presets and preferences.** Friction saves the names, schedules, pause
+  lengths and apps you choose. In versions with per-preset Essentials, new
+  Apps and Lockscreen pauses can last up to **1 minute on Free** or
+  **7 minutes on Pro**. Friction also stores theme and vibration preferences,
+  setup status, your Silver Pass balance, timing information and pending
+  Hard mode changes.
+- **App picker and Essentials.** Friction reads installed app names, package
+  identifiers and icons to show your choices. It identifies a compatible
+  dialer for the pinned Phone shortcut. Phone is the only Essential on Free.
+  With Pro you can save up to three additional shortcuts for each Lockscreen
+  preset. The longest active Lockscreen preset supplies the shortcuts.
+- **Gate detection.** Friction uses foreground app and window identifiers,
+  screen-off and unlock events, and permission and battery settings to decide
+  when to show a pause and to check whether setup is complete.
+- **History.** Friction records which gates appeared, the relevant app
+  identifier, timing, time spent pausing, outcomes and passes used. A device
+  upgraded from an earlier version may also contain records of timed sessions
+  (start and end times, duration, status and allowed apps) and thoughts you
+  previously saved, with their timestamps and session references.
 
-Friction's purchase-verification requests do not send these presets, installed-app selections,
-Accessibility events, history or thoughts to our purchase-verification server.
-History and thoughts are stored in a local Room database. Friction disables
-Android cloud backup and device-transfer backup for its own app storage; there
-is no Friction cloud-sync service for this local content.
+**Set Intent is optional.** You can type up to 40 characters on a gate.
+Closing the keyboard leaves the text visible on that gate so you can edit it
+again. Friction does not save this text in History, carry it into a future
+gate or send it to our servers. Your keyboard may process what you type
+under its own settings and privacy policy.
+
+History and older saved thoughts are stored in a local database. Friction
+does not include your presets, app selections, Accessibility events or History
+in purchase-verification requests. Friction opts out of Android cloud backup
+and device-to-device backup for its app storage and does not offer cloud sync
+for this content.
 
 ## Purchases, Pro access and installation verification
 
@@ -89,8 +101,8 @@ Network and hosting services also receive normal connection/request information,
 which can include IP address, request time, route, status and diagnostic/security
 metadata. Google Play and its billing components may process operational information
 when they are initialized or used, including for service operation and fraud
-prevention. This activity is distinct from uploading your Friction thoughts,
-settings or Accessibility history.
+prevention. Friction does not include your intent text, presets or local
+History in these requests.
 
 Our custom error handling avoids logging purchase tokens and request bodies.
 Automatic Worker traces are disabled because provider URLs can contain purchase
@@ -104,11 +116,10 @@ recovery, security, abuse prevention and diagnosing service failures.
 
 Different kinds of information have different lifecycles:
 
-- Local settings, history, thoughts and cached purchase-access data remain until
-  the relevant app control removes them, app storage is cleared or the app is
-  uninstalled. Cached purchase-access data can also be updated or cleared by
-  ownership/verification results. Deleting a thought or clearing History does
-  not delete other data.
+- Local settings, History, older saved thoughts and cached purchase-access data
+  can remain until you remove them in the app, clear app storage or uninstall
+  Friction. Ownership checks can also update or clear cached purchase access.
+  Set Intent text is not part of these saved records.
 - Server entitlement-verification records currently have no automatic expiry.
   They can remain to support ownership verification, restores, purchase disputes
   and abuse prevention. Clearing your phone does not remove those records.
@@ -129,28 +140,36 @@ Provider retention and any lawful retention requirements also apply.
 
 ## Permissions and device features
 
-Accessibility access lets Friction detect the app/window in use, show configured
-gates and return to Focus when a non-allowed app opens. Friction is configured not
-to retrieve window contents, messages, passwords, screenshots or text typed into
-other apps. Trusted Android settings and call screens remain accessible.
-You can disable the service in Android settings.
+**Accessibility access (Monitor)** lets Friction detect changes to the active
+app or window, show configured gates and bring back an unfinished pause when
+you leave an Essential. The service is not configured to retrieve window
+contents, messages, passwords, screenshots or text typed into other apps.
+If you select Settings in an Apps preset, its main screen may show a pause.
+Friction is designed to give priority to calls and system controls for
+managing permissions or uninstalling the app. You can disable Monitor in
+Android's Accessibility settings.
 
-Display-over-other-apps access supports gates. Battery-reliability settings help
-background operation. Notifications support Focus timing and local reminders;
-vibration supports haptics; boot events support recovery and rescheduling.
-Internet/network access supports purchase services.
+Display-over-other-apps access supports gates. Optional battery settings help
+Friction work in the background. Notifications provide local reminders,
+vibration provides feedback and boot events help reschedule reminders and
+pending changes. Internet access supports purchase services.
 
 Friction does not request Device Admin, microphone, contacts or device-location
 permissions. That statement concerns Android permission requests; it is not a
 claim that a network provider never receives an IP address. Call-related checks
 use Android audio state and trusted call-app identities, not call contents.
+The Phone shortcut opens the dialer without placing a call.
 
 ## Your choices, local deletion and privacy requests
 
-You can edit presets, revoke Android permissions, delete individual thoughts and
-clear local History. Hard mode can delay preset changes or preset reset; choosing
-Clear history deletes history/thoughts immediately. Reset setup alone does not
-erase all app data, purchase records or pass balances.
+You can edit presets, revoke Android permissions and delete individual thoughts
+from earlier versions in History. **More → Settings → Reset setup** removes
+your presets and their Essentials. It does not, by itself, clear History,
+your Silver Pass balance or purchase records.
+
+To delete your local history and older saved thoughts as part of a reset,
+select **Clear history** before confirming. This deletion is permanent and
+is not delayed by Hard mode, even if the preset reset takes effect later.
 
 Clearing app storage or uninstalling removes local Friction data and cached access.
 It does not cancel/refund a Google Play purchase or automatically delete our
@@ -172,7 +191,7 @@ marketing list. Please avoid unnecessary sensitive information.
 
 Legal and troubleshooting pages open in your browser. Their hosting providers
 may receive normal web-request information. Friction does not attach your
-presets, history or thoughts to those links.
+presets, History, saved thoughts or Set Intent text to those links.
 
 ## Children, security and changes
 
@@ -181,7 +200,8 @@ information to us, contact us.
 
 Local app storage protections, HTTPS, installation keys, signed receipts and
 limited encrypted recovery storage help protect data, but no system is risk-free.
-Local thoughts are not an end-to-end encrypted notes service.
+Friction is not an encrypted notes service. Avoid typing sensitive information
+on a gate where someone else might see it.
 
 We will update this policy and its effective date when our practices change,
 with additional notice where required. Your applicable privacy rights are not

@@ -3,7 +3,7 @@ title: "Terms and Conditions"
 description: "The terms that govern use of Friction and Friction Pro."
 ---
 
-**Effective date:** 30 October 2026
+**Effective date:** 25 December 2026
 
 These Terms govern use of the Friction Android app, provided by Chirag Dua, operating under the Google Play developer name “Minor Character”.
 Your use is also subject to the [Privacy Policy](https://chiragdua25.github.io/friction-legal/privacy-policy/).
@@ -11,10 +11,13 @@ Nothing here excludes consumer rights that cannot lawfully be excluded.
 
 ## 1. What Friction does
 
-Friction is a digital-wellbeing and productivity tool. It can add a deliberate
-pause before selected apps open and, when enabled, after device unlock. Focus
-lets you choose a timed session and allowed apps. History records activity
-locally; Capture a thought saves short notes locally during Focus.
+Friction lets you pause before opening selected apps or after unlocking your
+device. You choose when these pauses apply using Apps and Lockscreen presets.
+We call the screen that shows a pause a “gate”.
+
+**Set Intent** lets you type a short reminder for the current gate. This is
+optional. Closing the keyboard leaves your text visible on that gate. Friction
+does not save it to History or send it to our servers.
 
 Friction is not a medical, mental-health, emergency, parental-control, anti-theft,
 security or communications service. It does not guarantee changes in behaviour,
@@ -23,10 +26,24 @@ access, calls, alarms, medical needs or safety-critical communications.
 
 ## 2. Free features and Friction Pro
 
-Friction has Free features and an optional Friction Pro lifetime purchase.
-Current limits are up to one-minute pauses, three-hour Focus sessions and four
-allowed apps for Free; verified Pro supports pauses up to five minutes, Focus
-up to 12 hours and up to eight allowed apps. The app shows available choices.
+These limits apply to new Apps and Lockscreen pauses in versions with
+Essentials for each Lockscreen preset. Earlier versions may have different
+features and limits.
+
+- **Free:** Set pauses from 10 seconds to **1 minute**. Phone is the only
+  Essential.
+- **Friction Pro:** Set pauses from 10 seconds to **7 minutes**. You can add
+  up to **3 optional apps** alongside Phone for each Lockscreen preset.
+
+Essentials are shortcuts you can use before completing a Lockscreen pause.
+Phone is always the first slot and cannot be removed. It opens a compatible
+dialer if one is available; Friction does not place a call. Optional apps with
+an active Apps gate stay hidden. If you open an Essential during a pause,
+you must start the full pause again when you return. This does not use a pass.
+
+When Lockscreen presets overlap, the longest active pause determines both the
+duration and the shortcuts. The lists are not combined. If that preset has no
+optional apps, only Phone is available on devices with a compatible dialer.
 
 Friction Pro is a one-time, non-consumable Google Play purchase, not a recurring
 subscription. “Lifetime” means the Pro entitlement has no scheduled subscription
@@ -47,10 +64,11 @@ payment is not active Pro access. Google Play and our purchase-verification serv
 must be available for a new verification or restore.
 
 A successful payment can be followed by a temporary activation delay if network
-or verification services fail. Use Restore or contact support rather than buying
-the same item again. Restore checks eligible ownership; it does not intentionally
-place another order. It normally requires the Google Play account used for the
-purchase and a compatible supported installation.
+or verification services fail. **If you already paid, do not buy Pro again.**
+Check your order in Google Play, switch to the account you used to buy Pro and
+tap **Restore purchases** in Friction. This checks ownership without placing
+another order. If you still cannot restore access on a compatible device,
+contact support.
 
 The app may check Play ownership when opened and refresh server verification
 periodically or when Restore is used. Previously verified active access can be
@@ -78,40 +96,35 @@ the purchase and applicable circumstances; these Terms do not promise automatic
 approval of every request or impose a new universal refund deadline.
 Never send your Google password, private keys or card number to support.
 
-## 5. Passes and protected timing
+## 5. Silver Passes and protected timing
 
-Focus Golden Passes are free, local, consumable allowances for ending Focus early.
-A new installation starts with one Focus pass. One pass can accrue for each new
-month recognized by Friction's protected clock, with a maximum balance of two.
-Unused passes carry forward only up to that cap. Several elapsed protected months
-can replenish a balance only up to two; a grant skipped because the balance was
-already full is not banked beyond the cap.
+A Silver Pass lets you skip a Lockscreen pause, not an Apps pause. A new
+installation starts with one pass. You receive one more each day according
+to Friction's protected clock, up to **2 passes** in total. Unused passes
+carry over, but days at the limit do not earn extra passes for later.
 
-Lockscreen passes have their own separate balance and remain daily in this version:
-initially one, with one per protected day and a maximum balance of two. Spending
-a Focus pass does not spend a lockscreen pass.
+The same rules apply to Free and Pro. Silver Passes are stored locally and
+are not sold, transferable or redeemable for money. Updating the app does
+not grant another starting pass.
 
-The protected clock is intended to prevent obtaining extra passes or shortening
-Hard mode waits by editing phone date/time. It is initially seeded from device time
-and then advances conservatively. Restarts/powered-off time can delay refills and
-pending changes; grants are not guaranteed at the exact first-of-month midnight
-shown by a subsequently edited phone calendar.
-
-These passes are not currently sold, cash, transferable currency or redeemable
-for money. There is no paid “End Focus Early” offer in these Terms or this release.
-Pro does not create an additional pass grant under the current rule.
-An update from an older version does not promise another new-install grant.
+Friction's protected clock starts from your device time. It helps prevent
+changes to the phone's date and time from granting extra passes or shortening
+Hard mode waits. Restarts and time with the device switched off can delay
+refills and pending changes beyond the midnight shown on your device.
 
 ## 6. Permissions, Hard mode and your choices
 
-You decide which apps/presets to configure and which Android permissions to grant.
-Accessibility access, overlays, battery-reliability settings and notifications
-support the related features. You can review/revoke them in Android settings.
+You choose your presets and which Android permissions to grant. Friction uses
+Accessibility access (Monitor), permission to display over other apps and
+notifications. Battery reliability settings are optional. You can review or
+revoke permissions in Android settings. If you select Settings in an Apps
+preset, opening its main screen may also show a pause. Friction is designed
+to give priority to calls and system controls for managing permissions or
+uninstalling the app.
 
-Hard mode is optional and requires confirmation. Preset edits and requests to
-turn it off can be delayed until the next protected day boundary (midnight in
-Friction's protected time). It does not prevent access to trusted Android settings,
-revoking permissions or uninstalling the app.
+Hard mode is optional and requires confirmation. When it is on, Friction
+schedules preset changes (including Essentials), preset resets and requests
+to turn Hard mode off for the next midnight on its protected clock.
 
 You are responsible for using Friction only on authorized devices, keeping your
 device unlock method available, reviewing its settings and checking that it works
@@ -119,14 +132,15 @@ as expected. Do not configure it in a way that interferes with essential access.
 
 ## 7. Local content, reset and deletion
 
-Presets, history and thoughts are local app content, not a cloud-backup service.
-Do not use Friction as the only copy of important notes.
+Friction stores presets and History on your device. It does not provide a
+cloud backup of this content. You can delete individual thoughts saved in
+earlier versions from History.
 
-Deleting a thought or choosing Clear history cannot be undone through Friction.
-Clear history removes recorded history and thoughts, not remote billing records.
-Reset setup clears preset/selected-app setup; it does not automatically reset all
-pass balances, remove every purchase credential or delete history. With Hard mode,
-preset reset can be delayed, while expressly choosing Clear history is immediate.
+**More → Settings → Reset setup** removes your presets and their Essentials.
+It does not revoke permissions, reset your Silver Pass balance or clear
+History by default. If you also select **Clear history** and confirm, Friction
+deletes your local history and any older saved thoughts. This cannot be undone.
+Hard mode can delay the preset reset, but not the history deletion.
 
 Clearing app storage or uninstalling removes local app data and cached access.
 It does not automatically erase remote purchase-verification records or refund
@@ -136,7 +150,7 @@ a Play purchase. See the Privacy Policy for retention and privacy requests.
 
 Behaviour varies with Android versions, phone manufacturers, battery management,
 accessibility settings and other device restrictions. Background activity,
-reminders, gates and session recovery may be delayed or stopped. Internet,
+reminders and gates may be delayed or stopped. Internet,
 Google Play or backend outages can affect purchases, verification and restore.
 
 We may provide updates for compatibility, reliability, security and feature
